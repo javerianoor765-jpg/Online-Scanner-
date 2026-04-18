@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name: Online Scanner
+ * Plugin URI: https://docimgscan.com/
  * Description: Professional browser-based document scanner. Secure, modular, and fast.
  * Version: 1.0.0
  * Author: Antigravity
